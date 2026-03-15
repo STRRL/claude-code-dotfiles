@@ -1,7 +1,8 @@
 ---
 description: Generate or enrich documentation comments (godoc/jsdoc/javadoc) for code elements in any language
+user-invocable: true
+argument-hint: "[file-path] or [class/method/struct name]"
 allowed-tools: read, write, edit, glob, grep
-argument-hint: [file-path] or [class/method/struct name]
 ---
 
 # Update Comment Documentation
@@ -37,8 +38,8 @@ For the given code element specified by $ARGUMENTS, generate or enrich the docum
 2. If $ARGUMENTS is a specific element name, search for it in the codebase and document it
 3. Preserve existing documentation and enrich it rather than replacing it entirely
 4. Follow the existing code style and documentation patterns in the project
-5. Never use end-of-line comments (per project guidelines)
-6. Never use Chinese in code comments (per project guidelines)
+5. Never use end-of-line comments
+6. Never use Chinese in code comments
 
 ## Output
 
