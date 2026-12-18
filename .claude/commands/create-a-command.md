@@ -1,6 +1,6 @@
 ---
 description: Create a new Claude Code slash command following best practices
-allowed-tools: write, read, bash
+allowed-tools: Write, Read, Bash
 argument-hint: <command-name> <purpose>
 ---
 

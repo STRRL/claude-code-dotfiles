@@ -1,6 +1,6 @@
 ---
 description: Intelligently resolve git merge conflicts by analyzing changes from both branches and preserving features from all sides
-allowed-tools: bash, read, write, edit, grep, glob
+allowed-tools: Bash, Read, Write, Edit, Grep, Glob
 argument-hint: "[file-path] - optional specific file to resolve, or leave empty to resolve all conflicts"
 ---
 
@@ -34,17 +34,17 @@ I'll help you resolve merge conflicts by analyzing changes from both branches an
 
 ## Starting conflict resolution...
 
-!git status --porcelain | grep "^UU\|^AA\|^DD"
+!`git status --porcelain | grep "^UU\|^AA\|^DD"`
 
 ### Checking merge/rebase status
-!git status
+!`git status`
 
 ### Getting branch information
-!git rev-parse --abbrev-ref HEAD
-!git log --oneline --graph -n 10 --all
+!`git rev-parse --abbrev-ref HEAD`
+!`git log --oneline --graph -n 10 --all`
 
 ### Analyzing conflicts in detail
-!git diff --name-only --diff-filter=U
+!`git diff --name-only --diff-filter=U`
 
 $ARGUMENTS
 

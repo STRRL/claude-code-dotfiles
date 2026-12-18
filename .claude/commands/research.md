@@ -1,6 +1,6 @@
 ---
 description: Execute multiple research tasks in parallel on a given topic, exploring different aspects simultaneously
-allowed-tools: task, read, write, grep, glob, websearch, webfetch
+allowed-tools: Agent, Read, Write, Grep, Glob, WebSearch, WebFetch
 argument-hint: <topic or feature to research>
 ---
 

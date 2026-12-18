@@ -1,6 +1,6 @@
 ---
 description: Review GitHub PR comments and help resolve them (fix now, fix later, or no changes needed)
-allowed-tools: WebFetch, Bash, Read, Edit, Write, Grep, Glob, Task, AskUserQuestion
+allowed-tools: WebFetch, Bash, Read, Edit, Write, Grep, Glob, Agent, AskUserQuestion
 argument-hint: <github-pr-comment-url> [additional-urls...]
 ---
 

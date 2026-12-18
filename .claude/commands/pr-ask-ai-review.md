@@ -1,6 +1,6 @@
 ---
 description: Leave a comment on the current PR asking AI reviewers to review it
-allowed-tools: bash
+allowed-tools: Bash
 ---
 
 # Ask AI Reviewers to Review the Current PR
