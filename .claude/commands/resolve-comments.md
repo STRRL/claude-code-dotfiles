@@ -83,7 +83,5 @@ Use the AskUserQuestion tool to ask the user how they want to handle this commen
 
 ## Important Notes
 
-- Always be respectful and professional in comment responses
-- Provide clear explanations for your decisions
 - When fixing code, ensure the fix aligns with the codebase style and conventions
 - For "fix it later" issues, include enough context so the issue is actionable standalone
